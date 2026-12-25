@@ -20,14 +20,20 @@
 
 ## Proposed plant shortlist (Claude's proposal, not a decision)
 
-Plants listed as non-toxic to dogs by the ASPCA. Check each purchase against the ASPCA list before it goes on the dragon.
+Check each purchase against the ASPCA toxic and non-toxic plant lists before it goes on the dragon. Correction (same day): an earlier version of this entry said every candidate was ASPCA-listed as non-toxic. price-watcher's ASPCA check (2026-12-25) found that only some are:
+
+- ASPCA-listed non-toxic to dogs: Fittonia; *Soleirolia soleirolii* (listed as "Paddy's Wig"); *Sedum morganianum* (burro's tail); broccoli (safe-foods list).
+- Not on the ASPCA list either way, so dog safety is unconfirmed: chia as a sprout, garden cress (*Lepidium sativum*), radish, *Tillandsia*, *Sagina subulata*, true mosses. ASPCA's "Irish Moss" page is a different plant (*Selaginella*), and its "Baby's Tears" page is *Hypoestes*, not *Soleirolia*.
+- ASPCA-listed toxic: watercress (*Nasturtium officinale*). Buy only garden cress (*Lepidium sativum*); do not substitute watercress.
 
 | Role | Candidates | Rationale |
 | --- | --- | --- |
 | First tests and seed retention (`001`, `004`) | Chia (on hand), garden cress, radish or broccoli microgreens | Germinate in about 1–4 days with little medium; wet chia gels and may cling to inserts. |
 | Long-term dorsal inserts | Irish moss (*Sagina subulata*) plugs, cushion or sheet moss | Shallow-rooted and close to the concept's look. |
-| Low-medium fallback for inserts | Air plants (*Tillandsia*), small sedum cuttings | Need little or no medium if inserts hold very little. |
+| Low-medium fallback for inserts | Air plants (*Tillandsia*), *Sedum morganianum* (the only ASPCA-confirmed sedum) | Need little or no medium if inserts hold very little. |
 | Planted base | Fittonia, baby tears (*Soleirolia soleirolii*) | Small leafy plants matching the concept base. |
+
+Sourcing notes from price-watcher (2026-12-25): *Sagina subulata* is an outdoor perennial mostly shipped in spring, so hold it; live sheet moss and Fittonia are available online with winter-shipping heat packs; garden-center listings sold as "baby tears" may be a different plant (for example *Pilea depressa*), so check the species name.
 
 Excluded because of the dog: pothos and creeping fig (*Ficus pumila*), both on the ASPCA list as toxic to dogs. The earlier chat suggestion of creeping fig is withdrawn.
 
