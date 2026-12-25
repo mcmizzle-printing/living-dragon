@@ -40,6 +40,10 @@ Kevin received this product as the first month of a TimeMass subscription. He su
 
 Project implications, proposed: the supplier's own usage puts seeds in potting soil held by a TimeMass pod, not on bare filament. Dorsal insert designs should therefore be evaluated with a soil-holding pocket as well as bare-surface seed retention. The supplier's rinse step is a water exposure before planting; record it in `002-water-exposure` and the glow measurements. Printing the supplier's seed pod at 35% is a candidate first TimeMass print, separate from dragon geometry.
 
+## Drying plan — proposed, not validated
+
+Kevin will dry TimeMass in his Bambu AMS 2 Pro (2026-12-25). Bambu lists the AMS 2 Pro's maximum drying temperature as about 65°C (not yet checked against the unit's own documentation), below the supplier's 68°C for at least 24 hours. Proposed: dry at the AMS 2 Pro maximum for longer than 24 hours and weigh the spool before and after to record mass loss. Whether 65°C dries this product adequately is untested. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
+
 ## Manual limitation
 
 The manual's general introduction advises against Bambu push-type AMS feeding and recommends manual swaps. Verify the actual machine and feed path before applying that guidance; the project has no validated P2S or H2C preset.
