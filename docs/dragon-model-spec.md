@@ -81,3 +81,13 @@ AI generates the raw sculpt; scripted Blender work turns it into a print. Each s
   - Round 4: a taller neck; a compact basin about as long as the body; the dragon on the back rim; a true front view.
 
   The round-4 set (`front-04`, `side-04`, `back-04`, `three-quarter-04`) is consistent across views and is the candidate for G2. The side view is drawn from slightly above, not a true profile. Images are kept in the git-ignored `work/reference-views/` with `SHA256SUMS`, not committed.
+- **G1 approved by Kevin, 2026-12-25:** the round-4 set.
+- **G2 raw meshes, 2026-12-25 (in progress):** free Hunyuan3D Hugging Face demo pages, driven through Claude in Chrome. Meshes and renders are in the git-ignored `work/meshes/` and `work/renders/g2/`.
+
+  | Mesh | Model and input | Triangles | Result |
+  | --- | --- | --- | --- |
+  | 01 | Hunyuan3D 2.1, `three-quarter-04` only, octree 256 | 438k | Good front match; wings are flat sheets; back is guessed; scales soft |
+  | 02 | Hunyuan3D 2.1, `front-04` only, octree 512, 50 steps | ~1.1M | Rejected: with no depth information the basin stretched into a long tray |
+  | 03 | Hunyuan3D 2 multi-view, `front-04`, `back-04`, `side-04` as the right view; standard mode, high decoding | 1.23M | Best so far: correct proportions all round, compact basin, angled wings; detail soft, with scales largely lost and belly plates and head frills kept |
+
+  Mesh 03 is the working candidate. Its detail is short of R5, so G3 must restore scale relief, for example with a displacement pattern in Blender. No mesh checks (R6, watertightness) have been run on 03 yet.
