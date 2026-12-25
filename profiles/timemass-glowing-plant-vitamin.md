@@ -7,6 +7,7 @@
 Reviewed 2026-09-07:
 
 - [Product page](https://www.timeplast.com/shop/p/glowing-plant-vitamin)
+- Timeplast subscription welcome email, 2026-08-22, supplied by Kevin 2026-12-25 (summarized below).
 - [TimeMass user manual](https://www.timeplast.com/s/TimeMass-user-manual.pdf): product section begins at PDF page 190 (page numbering within the document is inconsistent).
 
 ## Product-page guidance and claims
@@ -25,6 +26,19 @@ On hand (Kevin, 2026-12-25): a 0.8 mm nozzle and two BIQU plates bought for this
 Per the same records, Kevin treats the 256 mm plate as dedicated to Timeplast, not a general spare. [BIQU product page](https://biqu.equipment/products/biqu-panda-buildplate-cryogrip-pro).
 
 Not confirmed: that "CryoGrip Pro, Blue/Glacier" is the exact "Cryogrip blue plate" the supplier means (check the product page's variant list or the plate's label), that the 256 mm plate fits the P2S, and whether a 0.8 mm nozzle is available for a P2S. Kevin's 0.8 mm nozzle is for the H2C, which is busy; prototyping starts on the P2S printers. No print has been run.
+
+## Subscription welcome email
+
+Kevin received this product as the first month of a TimeMass subscription. He supplied Timeplast's welcome email (dated 2026-08-22) on 2026-12-25; the email itself is not stored here. It adds these supplier statements, all unverified:
+
+- The product is a subscriber-exclusive filament made with "non-toxic strontium aluminate" and the supplier's plant vitamin formula.
+- The enclosed project is a glowing seed pod planter, with an STL linked from the email (not yet downloaded into this repository). The supplier suggests printing it at 35% scale as a seed starter, then 65%, 85%, and 100% as the plant grows.
+- After printing, rinse the pod thoroughly with water "to activate the plant vitamins and glowing effect."
+- While the pod is still wet, fill it about three-quarters with potting soil, lightly compressed; sow seeds on the surface and cover with about 1/4 inch (6 mm) of soil; mist to keep it damp but not saturated; germinate somewhere warm and shaded, then move to light.
+- Recommended plants: herbs, small flowers, succulents.
+- Print parameters are referred to a supplier-made ChatGPT assistant rather than published settings. Treat its output as unverified guidance, like the manual's conflicting drying times.
+
+Project implications, proposed: the supplier's own usage puts seeds in potting soil held by a TimeMass pod, not on bare filament. Dorsal insert designs should therefore be evaluated with a soil-holding pocket as well as bare-surface seed retention. The supplier's rinse step is a water exposure before planting; record it in `002-water-exposure` and the glow measurements. Printing the supplier's seed pod at 35% is a candidate first TimeMass print, separate from dragon geometry.
 
 ## Manual limitation
 
