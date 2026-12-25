@@ -35,9 +35,22 @@ The product page (re-read 2026-12-25) carries the supplier's generic profile, la
 
 Presets created by the Farmhand session with Kevin's approval (2026-12-25), as Bambu Studio user presets for the P2S with a 0.8 mm nozzle; checked in the preset files the same day:
 
-- Filament: "Timeplast TimeMass Glowing Plant Vitamin (supplier start) @Bambu Lab P2S 0.8 nozzle", id `P3f5ee9e`. Nozzle 230°C (max 240°C), flow ratio 0.92, max volumetric speed 12 mm³/s, fan max 15%, retraction 0.4 mm, density 1.30 (estimate). Bed 95°C for textured/engineering/high-temp plate types, 75°C for cool/supertack types. For the BIQU CryoGrip, choose a 75°C plate type in Bambu Studio. Notes field carries the external-spool, door-open, and safety guidance.
+- Filament: "Timeplast TimeMass Glowing Plant Vitamin (supplier start) @Bambu Lab P2S 0.8 nozzle", id `P3f5ee9e`. Nozzle 230°C (max 240°C), flow ratio 0.92, max volumetric speed 12 mm³/s, fan max 15%, retraction 0.4 mm, density 1.30 (estimate; supplier file gives 1.241, update pending). Bed 95°C for textured/engineering/high-temp plate types, 75°C for cool/supertack types. For the BIQU CryoGrip, choose a 75°C plate type in Bambu Studio. Notes field carries the external-spool, door-open, and safety guidance.
 - Process: "0.30mm TimeMass (Timeplast start) @BBL P2S 0.8 nozzle": 0.3 mm layers, 0.35 mm first layer, 2 walls, prime tower off (single filament; differs from the supplier's "on").
 - Farmhand's own slicer cannot slice for a 0.8 mm nozzle yet, so slice in Bambu Studio. Farmhand's CLI test of `leaf-insert-v1.stl` on textured PEI: 0.3 h, 4.8 g (at the estimated density), no warnings. H2C 0.8 mm presets come later.
+
+## Supplier Bambu project files (2026-12-25)
+
+Timeplast's TimeMass page ([print profile section](https://www.timeplast.com/timemass#tp-profile)) offers "One profile, every spool" as Bambu project files for the A1, P1S and H2C with a 0.8 mm nozzle. Kevin downloaded the A1 file; Claude fetched the [P1S](https://www.timeplast.com/s/TimeMass-All-Filaments-P1S-08mm-8ww2.3mf) and [H2C](https://www.timeplast.com/s/TimeMass-All-Filaments-H2C-08mm-8p93.3mf) files. All three carry the same filament ("TimeMass 0.8mm") and process ("TimeMass All Filaments 0.8 mm"). The files themselves are not stored here.
+
+Compared with the Farmhand presets, the core settings match: nozzle, flow, pressure advance, volumetric limit, retraction, fan, layers, walls, infill, main speeds and brim. Differences:
+
+- **Density 1.241 g/cm³**, the first figure from the supplier. Previously estimated at 1.30.
+- Filament type **TPU** in the supplier file; the preset says PLA. The supplier's notes say "AMS systems push the filament, so they do not work with TimeMass."
+- The supplier's notes say "start 230 C, prints best at 240 C"; 240°C is also the stated ceiling.
+- Other differences (aux fan 70% vs 0, overhang fan thresholds, two infill speeds, prime tower, plate temperatures for non-PEI plates, nozzle hardness flag) were sent to the Farmhand session for Kevin to decide. The preset keeps 75°C for the CryoGrip and a hardened-nozzle requirement on purpose.
+
+The same page links a Safety Data Sheet (TPLST0021, revised 2026-07-23) and a newer GPT print assistant; the link in the subscription email no longer works.
 
 ## Subscription welcome email
 
