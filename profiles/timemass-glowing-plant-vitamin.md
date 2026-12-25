@@ -40,6 +40,10 @@ Kevin received this product as the first month of a TimeMass subscription. He su
 
 Project implications, proposed: the supplier's own usage puts seeds in potting soil held by a TimeMass pod, not on bare filament. Dorsal insert designs should therefore be evaluated with a soil-holding pocket as well as bare-surface seed retention. The supplier's rinse step is a water exposure before planting; record it in `002-water-exposure` and the glow measurements. Printing the supplier's seed pod at 35% is a candidate first TimeMass print, separate from dragon geometry.
 
+## Quantity on hand
+
+Kevin estimates 200–300 g on the spool (2026-12-25, not weighed). Rough planning estimate, not a measurement: a leaf insert might weigh about 5–10 g at the two-foot size (density and insert geometry unknown), and the concept shows roughly 30–40 dorsal inserts, so a full set could use about 150–400 g before test prints and waste. Proposed: spend this spool on prototypes and trials, and check whether the product can be reordered before committing to a full set. Weigh the spool (and estimate the empty spool's weight) before drying to set the real budget.
+
 ## Drying plan — proposed, not validated
 
 Kevin will dry TimeMass in his Bambu AMS 2 Pro (2026-12-25). Bambu lists the AMS 2 Pro's maximum drying temperature as about 65°C (not yet checked against the unit's own documentation), below the supplier's 68°C for at least 24 hours. Proposed: dry at the AMS 2 Pro maximum for longer than 24 hours and weigh the spool before and after to record mass loss. Whether 65°C dries this product adequately is untested. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
