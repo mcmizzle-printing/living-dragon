@@ -1,6 +1,6 @@
 # TimeMass Glowing Plant Vitamin — Timeplast
 
-**Status:** Product identified from Kevin's link; no project print or plant tests performed.
+**Status:** Product identified from Kevin's link and on hand (Kevin, 2026-12-25); no project print or plant tests performed.
 
 ## Supplier sources
 

@@ -7,7 +7,7 @@ Read `README.md`, `docs/status.md`, and the documents relevant to the task befor
 ## Project and location
 
 - Repository: `mcmizzle-printing/living-dragon` on GitHub.
-- Kevin keeps local printing projects under `~/Printing`; this checkout belongs at `~/Printing/living-dragon`. Do not create another canonical copy under Documents/Codex.
+- Kevin keeps local printing projects under `/Volumes/External/Printing`, also reachable through the symlink `~/Printing`; this checkout is `/Volumes/External/Printing/living-dragon` (`~/Printing/living-dragon`). Do not create another canonical copy under Documents/Codex.
 - Visual direction: Kevin supplied `docs/images/living-dragon-concept.png`, showing an upright winged dragon with an arched neck, curled tail, planted rocky base, and replaceable leaf-shaped dorsal inserts. Read `docs/concept.md` for design intent and unresolved engineering decisions.
 - Kevin prefers a large build and is leaning toward the H2C for plate size. Use H2C as the provisional planning target; ownership, installed nozzle, usable print envelope, and feed setup remain unverified. Do not infer that the whole dragon must fit on one plate.
 - Kevin likes roughly two feet tall (609.6 mm) as a working size, not a fixed requirement. For initial proportions, treat this as assembled height including the base; that measurement convention is a planning assumption. Keep overall size adjustable and reevaluate joints, wall thickness, and socket clearances when resizing rather than uniformly scaling validated interfaces.
@@ -35,7 +35,7 @@ There is no build system, dependency manifest, or automated test suite yet. For 
 
 ## Shared tooling boundary
 
-Kevin designates `mcmizzle-printing/printing-toolkit` as the home for common printing tooling. Its local checkout is `~/Printing/printing-toolkit`; its remote is https://github.com/mcmizzle-printing/printing-toolkit.
+Kevin designates `mcmizzle-printing/printing-toolkit` as the home for common printing tooling. Its local checkout is `/Volumes/External/Printing/printing-toolkit` (`~/Printing/printing-toolkit`); its remote is https://github.com/mcmizzle-printing/printing-toolkit.
 
 Reuse its existing geometry, mesh I/O, validation, rendering, and slicing tools before writing equivalents. Reusable new primitives, validators, printer support, and general utilities belong in printing-toolkit. Keep dragon geometry, project parameters, assembly logic, experiment protocols, and measurements in Living Dragon. Thin project-specific command wrappers may live here; do not copy toolkit internals into this repository.
 

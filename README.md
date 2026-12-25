@@ -16,7 +16,7 @@ Project scaffold for a dragon-shaped planter with modular scale sockets and expe
 
 ## Working with Claude and Codex
 
-The local checkout lives at `~/Printing/living-dragon`.
+The local checkout lives at `/Volumes/External/Printing/living-dragon`, also reachable as `~/Printing/living-dragon` through a symlink.
 
 - [.context/context.md](.context/context.md): the single shared context file; edit project instructions here.
 - [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md): short Markdown prompts directing Codex and Claude Code to read that same file.

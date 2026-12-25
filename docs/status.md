@@ -1,17 +1,20 @@
 # Project status
 
-Updated: 2026-09-07
+Updated: 2026-12-25
 
 ## Established
 
 - GitHub repository: `mcmizzle-printing/living-dragon` (private).
-- Local checkout: `~/Printing/living-dragon`, per Kevin's location preference.
+- Local checkout: `/Volumes/External/Printing/living-dragon` (`~/Printing` is a symlink to `/Volumes/External/Printing`), per Kevin's location preference.
 - Kevin uses both Claude and Codex. Shared instructions live in `../.context/context.md`; root `AGENTS.md` and `CLAUDE.md` are plain Markdown prompts directing each tool to read it, per Kevin's preference for a single context source and simple text entry points.
 - The requested directory structure and starter documentation exist.
 - Kevin prefers a large build and is leaning toward H2C for plate size; H2C is the provisional planning target.
 - Roughly two feet tall is an appealing working target, explicitly not a locked size.
 - Kevin designates `mcmizzle-printing/printing-toolkit` as the home for common printing tooling; Living Dragon keeps project-specific design and experiment work.
 - [Bootstrap plan](bootstrap.md) records the proposed first coupon and tooling integration sequence.
+- TimeMass Glowing Plant Vitamin and black PETG are on hand (Kevin, 2026-12-25); spool details not yet recorded.
+- Pantry chia is on hand; no other seeds or starter plants yet.
+- The household has a dog; plant choices and detachable parts must account for it.
 
 ## Current state
 
@@ -23,14 +26,15 @@ The visual direction is an upright winged dragon with an arched neck, curled tai
 
 - Set height, wingspan, footprint, and section boundaries for the supplied pose; define the curved three-insert prototype.
 - Verify the proposed H2C setup: usable envelope, installed nozzle, plate, and feed path; resolve the supplier profile inconsistencies recorded in the material profile.
-- Choose plants/growth medium and define watering, drainage, and cleaning.
+- Choose plants/growth medium from the proposed dog-safe shortlist in the [2026-12-25 build log](../build-log/2026-12-25-materials-on-hand-and-plant-shortlist.md); define watering, drainage, and cleaning.
+- Decide indoor or outdoor placement.
 - Select an editable design tool and reproducible export workflow.
 - Define socket/insert tolerances and measurable experiment acceptance criteria.
 - Select license terms when appropriate.
 
 ## Suggested next step
 
-Set the overall size and printing setup, then define a curved back segment with three insert sockets and measurable acceptance criteria. This is a proposed sequence, not a recorded user decision.
+Start a chia control germination on a neutral surface as the baseline for later insert trials, record PETG and TimeMass spool details, and order quick-germinating seeds and moss. Then set the overall size and printing setup, then define a curved back segment with three insert sockets and measurable acceptance criteria. This is a proposed sequence, not a recorded user decision.
 
 ## Handoff practice
 
@@ -38,4 +42,4 @@ Update this page when project state changes. Link detailed decisions and evidenc
 
 ## Latest context update
 
-Recorded Kevin's tentative two-foot height preference in shared context and the concept brief. Final size remains open; including the base in assembled height is a stated planning assumption. Checked the conversion to 609.6 mm and passed whitespace checks. No geometry changed. Next: establish adjustable overall proportions and the curved three-insert prototype.
+Recorded materials on hand (TimeMass, black PETG, pantry chia), the dog in the household, and a proposed dog-safe plant shortlist with a chia control step; see the [2026-12-25 build log](../build-log/2026-12-25-materials-on-hand-and-plant-shortlist.md). No geometry, prints, or tests. Plant choices are proposals, not decisions. Next: run the chia control and record spool details.

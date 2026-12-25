@@ -1,8 +1,9 @@
 # PETG structure
 
-**Status:** Candidate material; no print profile validated.
+**Status:** Candidate material; black PETG on hand (Kevin, 2026-12-25); no print profile validated.
 
-- Manufacturer, product, color, and batch: TBD
+- Manufacturer, product, and batch: TBD
+- Color: black
 - Printer and nozzle: TBD
 - Supplier processing and drying guidance: TBD
 - Layer height, walls, infill, and orientation: TBD
