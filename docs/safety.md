@@ -29,3 +29,5 @@ Supplier statements, not project findings. Sources: TimeMass User Manual Edition
 - **Cinnamon Detergent:** external use only; avoid eyes; do not ingest; concentrated cinnamon oil. Not a planter material.
 
 **Consequences for this project, proposed:** treat anything grown in a TimeMass insert as not for eating, by people or the dog. Keep the planter and spare inserts out of the dog's reach. Wear gloves when handling filament and wet inserts. Ask Timeplast for additive-specific safety data before any plant or water trial, and dispose of drain water from Photovoltaic tests as the manual directs.
+
+Kevin's decision (2026-12-25): he is not concerned about the dog and the TimeMass inserts, so the project will not wait on additive safety data from Timeplast. The supplier warnings above still stand as the supplier's own guidance, and the "not for eating" point is unchanged.
