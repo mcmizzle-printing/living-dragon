@@ -50,6 +50,29 @@ Kevin estimates 200–300 g on the spool (2026-12-25, not weighed). The supplier
 
 Kevin will dry TimeMass in his Bambu AMS 2 Pro (2026-12-25). Bambu lists the AMS 2 Pro's maximum drying temperature as about 65°C (not yet checked against the unit's own documentation), which cannot reach the 68°C option but can run the supplier's lower-temperature option, 55°C for 24 to 48 hours (product page, 2026-12-25). Proposed: dry at 55°C for 48 hours and weigh the spool before and after to record mass loss. Whether this dries this product adequately is untested. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
 
+## Supplier seed pod STL — digital checks only
+
+Kevin supplied the seed pod STL from the subscription email (2026-12-25). It is a third-party file with unknown license terms, so it is kept only in ignored scratch space (`work/supplier-seed-pod/seed_pod.stl`), not committed.
+
+Checks run 2026-12-25 with printing-toolkit v0.3.0 in a scratch virtual environment, plus ad-hoc measurement scripts:
+
+- Binary STL exported from OpenSCAD; 1,480 triangles; every edge shared by exactly two triangles (closed mesh).
+- Shape: open-topped cylinder with four vertical ribs. Outer diameter 100 mm (110 mm across the ribs), 125 mm tall, 4 mm walls, 3 mm floor with openings (likely drainage holes). Solid volume 202 cm³.
+- `ptk-check-all`: watertight; flagged "off bed" because the mesh is centered on the origin rather than at the toolkit's P2S bed position. The base sits at z = 0, so this is a placement note, not a defect.
+- `ptk-islands`: clean (worst unsupported reach 0.00 mm). The toolkit documents a blind spot for curved overhangs.
+- `ptk-render`: looked at; matches the description above.
+- Not run: `ptk-slicecheck`, because the toolkit's P2S slicer assumptions have not been checked for a 0.8 mm nozzle.
+
+At the supplier's scales:
+
+| Scale | Size (diameter × height) | Wall / floor | Solid volume | Rough mass at an assumed 1.3 g/cm³ |
+| --- | --- | --- | --- | --- |
+| 35% | 35 × 44 mm (39 mm across ribs) | 1.4 / 1.05 mm | 8.7 cm³ | about 11 g |
+| 65% | 65 × 81 mm | 2.6 / 2.0 mm | 55.5 cm³ | about 72 g |
+| 100% | 100 × 125 mm | 4.0 / 3.0 mm | 202 cm³ | about 260 g |
+
+The density is an assumption, not a supplier figure. At 35% the wall is narrower than two 0.8 mm extrusion lines, so the slicer may print it as one or two lines; check the slice preview. A 100% pod could use most of the spool.
+
 ## Manual limitation
 
 The manual's general introduction advises against Bambu push-type AMS feeding and recommends manual swaps. Verify the actual machine and feed path before applying that guidance; the project has no validated P2S or H2C preset.
