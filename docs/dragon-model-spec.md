@@ -71,3 +71,13 @@ AI generates the raw sculpt; scripted Blender work turns it into a print. Each s
 2. Image-to-3D: a free Hugging Face token (Hunyuan3D or TRELLIS hosted demos) or a paid service API key.
 3. Permission to upload the concept image and generated views to the chosen services.
 4. Size (R10), printer (R11), supports (R12) and eyes (R9).
+
+## Progress
+
+- **G1 reference views, 2026-12-25 (awaiting Kevin's approval):** made in ChatGPT through Claude in Chrome, in four rounds, from the concept board.
+  - Round 1: a single turnaround sheet.
+  - Round 2: separate views; head lowered; crest ridge strengthened.
+  - Round 3: two full-size wings (Kevin's choice; the concept's night panel shows both spread); the planter basin with the tail along the rim; large plate scales; a more ornate head.
+  - Round 4: a taller neck; a compact basin about as long as the body; the dragon on the back rim; a true front view.
+
+  The round-4 set (`front-04`, `side-04`, `back-04`, `three-quarter-04`) is consistent across views and is the candidate for G2. The side view is drawn from slightly above, not a true profile. Images are kept in the git-ignored `work/reference-views/` with `SHA256SUMS`, not committed.
