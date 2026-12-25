@@ -20,9 +20,9 @@ Updated: 2026-12-25
 
 ## Current state
 
-This is a planning scaffold. There are no CAD models, STL/3MF designs, executable build tools, installed project dependencies, automated tests, or recorded physical experiments. Kevin's concept board is saved in `images/living-dragon-concept.png`; the license has not been selected.
+The first prototype exists as digital geometry: back segment v1 (PETG fit coupon with three leaf sockets at 0.3, 0.6 and 0.9 mm clearance) and leaf insert v1 (TimeMass soil cup). A Python generator produces both STLs from the pinned printing-toolkit release, and they pass the toolkit's mesh, island and slicer checks; see [`cad/scale-sockets/README.md`](../cad/scale-sockets/README.md). Nothing has been printed. The fit test protocol is [`experiments/003-insert-geometry`](../experiments/003-insert-geometry/protocol.md). There are no physical results, validated print profiles or production parts. Kevin's concept board is saved in `images/living-dragon-concept.png`; the license has not been selected.
 
-The visual direction is an upright winged dragon with an arched neck, curled tail, planted base, and replaceable dorsal inserts; see [concept](concept.md). Engineering dimensions and assembly remain unresolved. PETG remains a candidate structural material. Kevin identified the TimeMass insert product; the [material profile](../profiles/timemass-glowing-plant-vitamin.md) records supplier evidence and unresolved processing questions.
+The visual direction is an upright winged dragon with an arched neck, curled tail, planted base, and replaceable dorsal inserts; see [concept](concept.md). Overall dimensions and assembly remain unresolved. PETG remains a candidate structural material. Kevin identified the TimeMass insert product; the [material profile](../profiles/timemass-glowing-plant-vitamin.md) records supplier evidence and unresolved processing questions.
 
 ## Open decisions
 
@@ -30,13 +30,13 @@ The visual direction is an upright winged dragon with an arched neck, curled tai
 - Verify the H2C setup: usable envelope and feed path; resolve the supplier profile inconsistencies recorded in the material profile.
 - Choose plants/growth medium from the proposed dog-safe shortlist in the [2026-12-25 build log](../build-log/2026-12-25-materials-on-hand-and-plant-shortlist.md); define watering, drainage, and cleaning.
 - Decide indoor or outdoor placement.
-- Select an editable design tool and reproducible export workflow.
-- Define socket/insert tolerances and measurable experiment acceptance criteria.
+- Select the organic modeling workflow for the full dragon (the Python generator covers mechanical coupons only).
+- Review the proposed acceptance criteria in experiment 003, then choose socket clearance from the fit test.
 - Select license terms when appropriate.
 
 ## Suggested next step
 
-Start a chia control germination on a neutral surface as the baseline for later insert trials, record PETG and TimeMass spool details, and order quick-germinating seeds and moss. Then set the overall size and printing setup, then define a curved back segment with three insert sockets and measurable acceptance criteria. This is a proposed sequence, not a recorded user decision.
+Print back segment v1 in PETG on a P2S (0.4 mm nozzle) and three leaf inserts in TimeMass once the spool is dry (0.8 mm nozzle), then run experiment 003. In parallel: start a chia control germination on a neutral surface as the baseline for later insert trials, record PETG and TimeMass spool details, and order quick-germinating seeds and moss. Then set the overall size and printing setup, then define a curved back segment with three insert sockets and measurable acceptance criteria. This is a proposed sequence, not a recorded user decision.
 
 ## Handoff practice
 
@@ -44,4 +44,4 @@ Update this page when project state changes. Link detailed decisions and evidenc
 
 ## Latest context update
 
-Recorded materials on hand (TimeMass, black PETG, pantry chia, BIQU CryoGrip Pro plates for H2C and P2S, a 0.8 mm nozzle going into a P2S), the dog in the household, and a proposed dog-safe plant shortlist with a chia control step; see the [2026-12-25 build log](../build-log/2026-12-25-materials-on-hand-and-plant-shortlist.md). No geometry, prints, or tests. Plant choices are proposals, not decisions. Next: run the chia control, record spool details, start PETG prototyping on the P2S printers, and dry TimeMass for a first print on the P2S with the 0.8 mm nozzle.
+2026-12-25: Added back segment v1 and leaf insert v1 (generator, STLs, digital checks), a pinned `requirements.txt` for printing-toolkit v0.3.0, and the experiment 003 fit protocol. Earlier the same day: recorded materials on hand, the dog, the plant shortlist, printers and plates, spool weight and the first drying run; see the [2026-12-25 build logs](../build-log/). Digital checks passed; no physical tests. Next: print the coupon and inserts and run experiment 003.

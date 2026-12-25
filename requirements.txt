@@ -1,0 +1,2 @@
+# Living Dragon Python dependencies. Install into ./.venv (see cad/scale-sockets/README.md).
+printing-toolkit @ git+ssh://git@github.com/mcmizzle-printing/printing-toolkit.git@v0.3.0

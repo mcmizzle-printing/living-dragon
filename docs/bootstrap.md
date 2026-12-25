@@ -1,6 +1,6 @@
 # Bootstrap plan
 
-Status: proposed implementation sequence. No environment has been created or prototype generated yet.
+Status: proposed implementation sequence. Steps 1–3 are under way as of 2026-12-25: back segment v1 and its insert are generated from a pinned toolkit release (see [`cad/scale-sockets/README.md`](../cad/scale-sockets/README.md)); step 4's physical print and fit test is pending.
 
 ## 1. Define one prototype
 
