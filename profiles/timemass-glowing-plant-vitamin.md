@@ -15,6 +15,8 @@ The supplier describes a printable filament containing strontium aluminate and p
 
 Product-specific directions specify a 0.8 mm nozzle, Cryogrip blue plate, and drying at 68°C for at least 24 hours. The embedded printing section instead names “Stick, Spark & Glow” and lists two hours of drying. Do not adopt that section as a verified profile for this product; resolve the mismatch before setting machine parameters.
 
+On hand (Kevin, 2026-12-25): Cryogrip blue plates for both the H2C and the P2S, and a 0.8 mm nozzle. Which printer the nozzle is installed in and whether these plates are the exact variant the supplier means are not yet confirmed; no print has been run.
+
 ## Manual limitation
 
 The manual's general introduction advises against Bambu push-type AMS feeding and recommends manual swaps. Verify the actual machine and feed path before applying that guidance; the project has no validated P2S or H2C preset.
@@ -28,7 +30,7 @@ Record batch, initial mass and dimensions, drying conditions, exposure duration,
 ## Still needed
 
 - Exact spool/batch and product-specific technical/safety documentation.
-- Confirmed first printer, nozzle, plate, and feed path.
+- Confirmed first printer and feed path; which machine has the 0.8 mm nozzle installed (plates and nozzle are on hand).
 - Resolution of conflicting supplier instructions and a validated print profile.
 - Species, growth medium, dose, dissolution rate, and exposure conditions.
 - Physical fit, water-exposure, glow, and plant-growth evidence.

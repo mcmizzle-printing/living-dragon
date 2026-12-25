@@ -16,6 +16,7 @@
 - TimeMass Glowing Plant Vitamin and black PETG have arrived.
 - No seeds or starter plants were on hand except pantry chia.
 - The household has a dog.
+- Cryogrip blue plates for both the H2C and the P2S, and a 0.8 mm nozzle, are on hand (the TimeMass supplier specifies both). Installed location of the nozzle not stated.
 
 ## Proposed plant shortlist (Claude's proposal, not a decision)
 

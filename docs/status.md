@@ -14,6 +14,7 @@ Updated: 2026-12-25
 - [Bootstrap plan](bootstrap.md) records the proposed first coupon and tooling integration sequence.
 - TimeMass Glowing Plant Vitamin and black PETG are on hand (Kevin, 2026-12-25); spool details not yet recorded.
 - Pantry chia is on hand; no other seeds or starter plants yet.
+- Cryogrip blue plates for both H2C and P2S, and a 0.8 mm nozzle, are on hand (Kevin, 2026-12-25).
 - The household has a dog; plant choices and detachable parts must account for it.
 
 ## Current state
@@ -25,7 +26,7 @@ The visual direction is an upright winged dragon with an arched neck, curled tai
 ## Open decisions
 
 - Set height, wingspan, footprint, and section boundaries for the supplied pose; define the curved three-insert prototype.
-- Verify the proposed H2C setup: usable envelope, installed nozzle, plate, and feed path; resolve the supplier profile inconsistencies recorded in the material profile.
+- Verify the proposed H2C setup: usable envelope, which printer has the 0.8 mm nozzle installed, and feed path; resolve the supplier profile inconsistencies recorded in the material profile.
 - Choose plants/growth medium from the proposed dog-safe shortlist in the [2026-12-25 build log](../build-log/2026-12-25-materials-on-hand-and-plant-shortlist.md); define watering, drainage, and cleaning.
 - Decide indoor or outdoor placement.
 - Select an editable design tool and reproducible export workflow.
@@ -42,4 +43,4 @@ Update this page when project state changes. Link detailed decisions and evidenc
 
 ## Latest context update
 
-Recorded materials on hand (TimeMass, black PETG, pantry chia), the dog in the household, and a proposed dog-safe plant shortlist with a chia control step; see the [2026-12-25 build log](../build-log/2026-12-25-materials-on-hand-and-plant-shortlist.md). No geometry, prints, or tests. Plant choices are proposals, not decisions. Next: run the chia control and record spool details.
+Recorded materials on hand (TimeMass, black PETG, pantry chia, Cryogrip blue plates for H2C and P2S, a 0.8 mm nozzle), the dog in the household, and a proposed dog-safe plant shortlist with a chia control step; see the [2026-12-25 build log](../build-log/2026-12-25-materials-on-hand-and-plant-shortlist.md). No geometry, prints, or tests. Plant choices are proposals, not decisions. Next: run the chia control, record spool details, and choose which printer gets the 0.8 mm nozzle for the first TimeMass print.
