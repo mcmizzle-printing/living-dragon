@@ -15,7 +15,16 @@ The supplier describes a printable filament containing strontium aluminate and p
 
 Product-specific directions specify a 0.8 mm nozzle, Cryogrip blue plate, and drying at 68°C for at least 24 hours. The embedded printing section instead names “Stick, Spark & Glow” and lists two hours of drying. Do not adopt that section as a verified profile for this product; resolve the mismatch before setting machine parameters.
 
-On hand (Kevin, 2026-12-25): Cryogrip blue plates for both the H2C and the P2S, and a 0.8 mm nozzle. Which printer the nozzle is installed in and whether these plates are the exact variant the supplier means are not yet confirmed; no print has been run.
+On hand (Kevin, 2026-12-25): a 0.8 mm nozzle and two BIQU plates bought for this product. Plate details come from price-watcher's records of Kevin's BIQU order (bought directly from BIQU, ordered 2026-09-07, delivered about 2026-09-15):
+
+| Plate | Listed fit | Recorded surface |
+| --- | --- | --- |
+| BIQU Panda BuildPlate CryoGrip Pro, 330 × 320 mm | Bambu H2C/H2D | "Blue/Glacier fine textures" |
+| BIQU Panda BuildPlate CryoGrip Pro, 256 × 256 mm | X2D/P1/P2/X1/A1 (P2 family; P2S not named) | "Blue/Glacier fine textures" |
+
+Per the same records, Kevin treats the 256 mm plate as dedicated to Timeplast, not a general spare. [BIQU product page](https://biqu.equipment/products/biqu-panda-buildplate-cryogrip-pro).
+
+Not confirmed: that "CryoGrip Pro, Blue/Glacier" is the exact "Cryogrip blue plate" the supplier means (check the product page's variant list or the plate's label), that the 256 mm plate fits the P2S, and which printer has the 0.8 mm nozzle installed. No print has been run.
 
 ## Manual limitation
 
