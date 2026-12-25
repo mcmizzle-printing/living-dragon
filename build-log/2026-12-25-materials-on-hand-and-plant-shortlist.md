@@ -16,7 +16,7 @@
 - TimeMass Glowing Plant Vitamin and black PETG have arrived.
 - No seeds or starter plants were on hand except pantry chia.
 - The household has a dog.
-- Cryogrip blue plates for both the H2C and the P2S, and a 0.8 mm nozzle, are on hand (the TimeMass supplier specifies both). Kevin owns an H2C and two P2S printers; the 0.8 mm nozzle is for the H2C, which is busy, so prototyping starts on the P2S printers.
+- Cryogrip blue plates for both the H2C and the P2S, and a 0.8 mm nozzle, are on hand (the TimeMass supplier specifies both). Kevin owns an H2C and two P2S printers; the H2C is busy, so prototyping starts on the P2S printers, and Kevin will install the 0.8 mm nozzle in a P2S for TimeMass.
 
 ## Proposed plant shortlist (Claude's proposal, not a decision)
 
