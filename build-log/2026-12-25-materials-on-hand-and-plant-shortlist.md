@@ -45,6 +45,10 @@ Excluded because of the dog: pothos and creeping fig (*Ficus pumila*), both on t
 
 Before any insert exists, germinate pantry chia on a neutral surface (damp paper towel and, if available, a black PETG scrap) to establish a baseline germination time and rate. Record seed source, count, temperature, watering, and daily photographs. This baseline is the comparison group for later TimeMass insert trials; it does not test TimeMass.
 
+## Update: chia control started
+
+Kevin started the chia control around 10:30 CST on 2026-12-25, about 1.5 hours before he reported it: pantry chia sprinkled on a wet paper towel and covered with plastic wrap. Not yet recorded: seed count, location and room temperature, light, and a day-0 photo. No PETG-scrap comparison was set up. Proposed daily record: photo, number sprouted (or an estimate if the seeds can't be counted), and whether the towel is still damp. Expect first sprouts in about 2–4 days.
+
 ## Cautions recorded
 
 - Do not eat anything grown on TimeMass inserts until product safety documentation is reviewed.
