@@ -54,6 +54,13 @@ Presets created by the Farmhand session with Kevin's approval (2026-12-25), as B
 
 - Filament: "Timeplast TimeMass Glowing Plant Vitamin (supplier start) @Bambu Lab P2S 0.8 nozzle", id `P3f5ee9e`. Nozzle 230°C (max 240°C), flow ratio 0.92, max volumetric speed 12 mm³/s, fan max 15%, retraction 0.4 mm, density 1.30 (estimate; supplier file gives 1.241, update pending). Bed 95°C for textured/engineering/high-temp plate types, 75°C for cool/supertack types. For the BIQU CryoGrip, choose a 75°C plate type in Bambu Studio. Notes field carries the external-spool, door-open, and safety guidance.
 - Process: "0.30mm TimeMass (Timeplast start) @BBL P2S 0.8 nozzle": 0.3 mm layers, 0.35 mm first layer, 2 walls, prime tower off (single filament; differs from the supplier's "on"). Edition 2 gives a reason for the tower, purging early water vapor, so turning it on is now proposed (Kevin's decision).
+
+Presets updated by the Farmhand session on Kevin's approval ("Do it", 2026-12-25), same IDs. Checked in the preset files the same day:
+
+- All three filaments: density 1.241, type TPU, overhang fan 15% at a 95% overhang threshold, vitrification 30°C, AMS drying 55°C for 24 h. These match Timeplast's P1S project file. Nozzle still 230°C with a 240°C ceiling; 75°C on cool and supertack plate types.
+- Kept different from the supplier file on purpose: aux fan 0 (supplier 70%) and hardened-nozzle requirement HRC 40 for Glowing Plant Vitamin and Photovoltaic (Cinnamon Detergent HRC 3).
+- Process: prime tower on, 40 mm wide, 4 mm brim; sparse infill 100 mm/s, internal solid infill 120 mm/s.
+- Farmhand's CLI re-slice of `leaf-insert-v1.stl` on P2S 0.8: 0.3 h, 4.5 g, bed 95°C, no warnings (reported, not rerun here). Whether the single-filament slice actually generates the prime tower has not been checked.
 - Farmhand's own slicer cannot slice for a 0.8 mm nozzle yet, so slice in Bambu Studio. Farmhand's CLI test of `leaf-insert-v1.stl` on textured PEI: 0.3 h, 4.8 g (at the estimated density), no warnings. H2C 0.8 mm presets come later.
 
 ## Supplier Bambu project files (2026-12-25)
