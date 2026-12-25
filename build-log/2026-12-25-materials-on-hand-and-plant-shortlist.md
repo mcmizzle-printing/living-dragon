@@ -9,7 +9,11 @@
 - Measurements and photographs: None.
 - Observations and failures: None.
 - Outcome against acceptance criteria: Not applicable; no criteria defined yet.
-- Next action: Start a chia control germination using pantry chia; record the PETG and TimeMass spool details.
+- Next action: Start a chia control germination using pantry chia; record the PETG spool details; reweigh the TimeMass spool after its first drying run.
+
+## Update: first TimeMass drying run
+
+TimeMass spool weighed 559 g gross before drying. Drying started in the AMS 2 Pro at 65°C for 4 hours (Kevin). Post-drying weight not yet recorded. Details are in the [TimeMass profile](../profiles/timemass-glowing-plant-vitamin.md).
 
 ## Facts from Kevin
 

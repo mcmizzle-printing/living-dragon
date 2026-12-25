@@ -48,7 +48,9 @@ Kevin estimated 200–300 g on the spool. Measured 2026-12-25, before drying: **
 
 ## Drying plan — proposed, not validated
 
-Kevin will dry TimeMass in his Bambu AMS 2 Pro (2026-12-25). Bambu lists the AMS 2 Pro's maximum drying temperature as about 65°C (not yet checked against the unit's own documentation), which cannot reach the 68°C option but can run the supplier's lower-temperature option, 55°C for 24 to 48 hours (product page, 2026-12-25). Proposed: dry at 55°C for 48 hours and weigh the spool before and after to record mass loss. Whether this dries this product adequately is untested. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
+Kevin will dry TimeMass in his Bambu AMS 2 Pro (2026-12-25). Bambu lists the AMS 2 Pro's maximum drying temperature as about 65°C (not yet checked against the unit's own documentation), which cannot reach the 68°C option but can run the supplier's lower-temperature option, 55°C for 24 to 48 hours (product page, 2026-12-25). Proposed: dry at 55°C for 48 hours and weigh the spool before and after to record mass loss. Whether this dries this product adequately is untested.
+
+First run (Kevin, 2026-12-25): AMS 2 Pro at 65°C for 4 hours, started from 559 g gross. 65°C is inside the supplier's 55–68°C range; 4 hours is between its two stated options (68°C for at least 2 hours, 55°C for 24–48 hours), so adequacy is untested. Result pending: reweigh on the same scale afterwards. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
 
 ## Supplier seed pod STL — digital checks only
 
