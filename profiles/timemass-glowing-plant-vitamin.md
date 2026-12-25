@@ -29,6 +29,10 @@ Per the same records, Kevin treats the 256 mm plate as dedicated to Timeplast, n
 
 Not confirmed: that "CryoGrip Pro, Blue/Glacier" is the exact "Cryogrip blue plate" the supplier means (check the product page's variant list or the plate's label), that the 256 mm plate fits the P2S, and that the 0.8 mm nozzle is hardened (strontium aluminate is generally considered abrasive). The H2C is busy, so Kevin will install the 0.8 mm nozzle in a P2S for the first TimeMass prints (2026-12-25). No print has been run.
 
+## Supplier print profile — starting point, not validated
+
+The product page (re-read 2026-12-25) carries the supplier's generic profile, labelled "for TimeMass Stick, Spark & Glow, tailored for printers with a 0.8 mm nozzle"; the Photovoltaic and Cinnamon Soap pages carry the same values. Key settings: 230°C nozzle (220–240°C; decomposition "begins above 240°C"), bed about 75°C on CryoGrip blue or 95°C on textured PEI with glue stick, 0.3 mm layers (0.35 mm first layer), 0.8 mm line widths, 2 walls, 20–25% grid infill, max volumetric speed 12 mm³/s, flow ratio 92%, pressure advance 0.05, retraction 0.4 mm at 15 mm/s, no fan for the first 3 layers and 15% maximum after, brim 6 mm, prime tower on, extruder door open. The full list was sent to the Farmhand session on 2026-12-25 to build presets; preset names will be recorded here once they exist. Density is not published.
+
 ## Subscription welcome email
 
 Kevin received this product as the first month of a TimeMass subscription. He supplied Timeplast's welcome email (dated 2026-08-22) on 2026-12-25; the email itself is not stored here. It adds these supplier statements, all unverified:
