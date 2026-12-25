@@ -22,3 +22,7 @@ Started on P2S-1 at about 11:56 through Farmhand (Library id `20261225113334-4e2
 - Clearances of 0.3, 0.6 and 0.9 mm per side, spread wide because TimeMass's wet behaviour is unknown.
 - No retention feature in v1; fit alone holds the insert, which the test measures.
 - Third-party seed pod STL kept out of the repository (license unknown).
+
+## Update: print finished
+
+Farmhand print history: P2S-1 job `living-dragon-back-segment-v1-p1-db238f99`, started 11:54, state FINISH at 13:09, 1.25 h in total (1.12 h printing), no pauses. Kevin confirmed it is done. Not yet recorded: photos, the pocket widths measured with calipers (experiment 003 step 1), and any visible defects.
