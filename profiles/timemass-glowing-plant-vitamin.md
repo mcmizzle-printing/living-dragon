@@ -8,7 +8,24 @@ Reviewed 2026-09-07:
 
 - [Product page](https://www.timeplast.com/shop/p/glowing-plant-vitamin)
 - Timeplast subscription welcome email, 2026-08-22, supplied by Kevin 2026-12-25 (summarized below).
-- [TimeMass user manual](https://www.timeplast.com/s/TimeMass-user-manual.pdf): product section begins at PDF page 190 (page numbering within the document is inconsistent).
+- [TimeMass user manual](https://www.timeplast.com/s/TimeMass-user-manual.pdf), 201-page earlier edition: product section begins at PDF page 190 (page numbering within the document is inconsistent). Superseded by Edition 2 below.
+- TimeMass User Manual, **Edition 2, October 2026** (71 pages), supplied by Kevin 2026-12-25. Summarized in the next section; it takes precedence over the older manual and the product-page readings where they differ.
+- Safety Data Sheet TPLST0021, revised 2026-07-23, linked from the TimeMass page; summarized in `docs/safety.md`.
+
+Supplier readings are as of 2026-12-25. Timeplast's site has been substantially revised recently (Kevin, 2026-12-25), so pages may not match these notes later. Both GPT print-assistant links (the one in the subscription email and the newer one on the TimeMass page) returned a ChatGPT 404 for Claude and for Kevin on 2026-12-25. Local copies of the three supplier 3MF files, both manuals and the SDS are in the ignored folder `work/supplier-docs-2026-12-25/` with a `SHA256SUMS` file; they are not committed because the license is unknown.
+
+## User manual Edition 2 (October 2026)
+
+Supplier statements, unverified. Teal-marked values in the manual were "updated in Edition 2". Points that change this project's records:
+
+- **Spool: 350 g** of filament per spool, made in Winter Springs, Florida. With the 559 g gross reading, this implies a spool tare of about 209 g (not weighed).
+- **Material:** Timeplast's proprietary polyethenol, about 70% water. Plant Vitamin core: 70% structured water and 20% calcium carbonate, plus carbon, nitrogen, phosphorus and sulfur compounds. Glowing Plant Vitamin adds strontium aluminate. The manual suggests "planter inserts and pot holders" and "seedling trays that dissolve" for Plant Vitamin, and "indoor planters with a soft glow" for Glowing Plant Vitamin.
+- **Dissolution:** starts only with continuous contact with **flowing** water; **stagnant water makes the material swell instead**. Rate depends on the lifespan grade (Active, Extended, Delayed, Passive), flow, temperature and wall thickness. Reference: each 0.3 mm layer of Active dissolves in about 5 minutes. The manual does not say which grade Plant Vitamin or Glowing Plant Vitamin is built on. Watering a planter is flowing water, so this is the main unknown for insert life; experiment 003's wet fit and `002-water-exposure` should cover both flowing and standing water.
+- **Profile:** one Standard profile for all three of Kevin's filaments (Glowing Plant Vitamin, Photovoltaic, Cinnamon Detergent), tested on a Bambu Lab A1 with a 0.8 mm nozzle. Nozzle 230°C, range 220–240°C; "decomposition (occurs above 240 °C)"; melts at about 165°C. This replaces the older manual's 230–245°C and ~250°C. Bed 95°C textured or no plate, about 75°C on CryoGrip blue. Textured plate recommended; brim 6 mm, skirt 2 loops; pressure advance 0.05 (start G-code `M900 K0.05`); **prime tower on**, 40 mm wide, "purges early water vapor". Fan 15% max, none for the first 3 layers. Ventilate and open the printer door.
+- **Drying: 55°C for 24 to 48 hours for all filaments.** The 68°C options from the product page are gone. Glowing Plant Vitamin is listed as an optical filament: "use the full 24 to 48 hours; moisture causes micro-bubbles that cut clarity and glow." The spool's roughly 2 h at 65°C plus 2 h at 55°C so far is well short of this.
+- **Feeding:** "works with AMS and other multi-material systems that pull filament, as well as with direct feeding". The older manual said it does not work with "push AMS systems like Bambu Lab's", and the supplier 3MF notes say the same. Edition 2 no longer names Bambu but still says "pull". Keep the external spool until Timeplast confirms (added to the question list).
+- **Print failures:** check for stop-and-start extrusion first, then lower the nozzle 10°C within 220–240°C. Design for long continuous extrusion paths.
+- **Naming:** "Cinnamon Detergent (formerly Cinnamon Soap)", Gen 5 Detergent formula, subscriber release, external use only. Photovoltaic contains zinc oxide nanoparticles, multi-walled carbon nanotubes and graphite; see `docs/safety.md`.
 
 ## Product-page guidance and claims
 
@@ -36,7 +53,7 @@ The product page (re-read 2026-12-25) carries the supplier's generic profile, la
 Presets created by the Farmhand session with Kevin's approval (2026-12-25), as Bambu Studio user presets for the P2S with a 0.8 mm nozzle; checked in the preset files the same day:
 
 - Filament: "Timeplast TimeMass Glowing Plant Vitamin (supplier start) @Bambu Lab P2S 0.8 nozzle", id `P3f5ee9e`. Nozzle 230°C (max 240°C), flow ratio 0.92, max volumetric speed 12 mm³/s, fan max 15%, retraction 0.4 mm, density 1.30 (estimate; supplier file gives 1.241, update pending). Bed 95°C for textured/engineering/high-temp plate types, 75°C for cool/supertack types. For the BIQU CryoGrip, choose a 75°C plate type in Bambu Studio. Notes field carries the external-spool, door-open, and safety guidance.
-- Process: "0.30mm TimeMass (Timeplast start) @BBL P2S 0.8 nozzle": 0.3 mm layers, 0.35 mm first layer, 2 walls, prime tower off (single filament; differs from the supplier's "on").
+- Process: "0.30mm TimeMass (Timeplast start) @BBL P2S 0.8 nozzle": 0.3 mm layers, 0.35 mm first layer, 2 walls, prime tower off (single filament; differs from the supplier's "on"). Edition 2 gives a reason for the tower, purging early water vapor, so turning it on is now proposed (Kevin's decision).
 - Farmhand's own slicer cannot slice for a 0.8 mm nozzle yet, so slice in Bambu Studio. Farmhand's CLI test of `leaf-insert-v1.stl` on textured PEI: 0.3 h, 4.8 g (at the estimated density), no warnings. H2C 0.8 mm presets come later.
 
 ## Supplier Bambu project files (2026-12-25)
@@ -80,7 +97,7 @@ First run (Kevin, 2026-12-25): AMS 2 Pro at 65°C for 4 hours, started from 559 
 | 0 h | 559 g | — |
 | about 2 h (mid-run check) | 556 g | −3 g |
 
-Kevin stopped the dry after about 2 hours (a little past the 556 g reading) so P2S-1 could print the PETG segment, then restarted it during the print: AMS 2 Pro set for 2 hours, which the printer capped at 55°C while printing (Farmhand fleet read, 11:54). Total time at temperature is therefore about 2 h at 65°C plus 2 h at 55°C, not a continuous 4 h at 65°C. Proposed: reweigh at 4 hours and every 2 hours after; treat the spool as dry when it loses less than about 1 g in 2 hours, then confirm with a test print. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
+Kevin stopped the dry after about 2 hours (a little past the 556 g reading) so P2S-1 could print the PETG segment, then restarted it during the print: AMS 2 Pro set for 2 hours, which the printer capped at 55°C while printing (Farmhand fleet read, 11:54). Total time at temperature is therefore about 2 h at 65°C plus 2 h at 55°C, not a continuous 4 h at 65°C. Edition 2 of the manual (supplied later the same day) calls for 55°C for the full 24 to 48 hours for this optical filament, so the proposal is now: continue at 55°C until at least 24 hours in total, reweighing every few hours; treat the spool as dry when it loses less than about 1 g in 2 hours, then confirm with a test print. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
 
 ## Supplier seed pod STL — digital checks only
 
@@ -107,7 +124,7 @@ The density is an assumption, not a supplier figure. At 35% the wall is narrower
 
 ## Manual limitation
 
-The manual's general introduction advises against Bambu push-type AMS feeding and recommends manual swaps. Verify the actual machine and feed path before applying that guidance; the project has no validated P2S or H2C preset.
+The older manual advised against Bambu push-type AMS feeding and recommended manual swaps. Edition 2 says AMS systems that pull filament work, without naming Bambu. Verify the feed path with Timeplast before using the AMS; the project has no validated P2S or H2C preset.
 
 ## Project implications — proposed, not validated
 
