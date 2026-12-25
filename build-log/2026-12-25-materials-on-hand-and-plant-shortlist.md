@@ -13,7 +13,7 @@
 
 ## Update: first TimeMass drying run
 
-TimeMass spool weighed 559 g gross before drying. Drying started in the AMS 2 Pro at 65°C for 4 hours (Kevin). Post-drying weight not yet recorded. Details are in the [TimeMass profile](../profiles/timemass-glowing-plant-vitamin.md).
+TimeMass spool weighed 559 g gross before drying. Drying started in the AMS 2 Pro at 65°C for 4 hours (Kevin). After 4 hours: 556 g gross, a 3 g loss (±1 g scale resolution). Proposed: 2 more hours, then reweigh. Details are in the [TimeMass profile](../profiles/timemass-glowing-plant-vitamin.md).
 
 ## Facts from Kevin
 
