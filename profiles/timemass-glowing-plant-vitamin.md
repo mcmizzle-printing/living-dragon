@@ -24,7 +24,7 @@ On hand (Kevin, 2026-12-25): a 0.8 mm nozzle and two BIQU plates bought for this
 
 Per the same records, Kevin treats the 256 mm plate as dedicated to Timeplast, not a general spare. [BIQU product page](https://biqu.equipment/products/biqu-panda-buildplate-cryogrip-pro).
 
-Not confirmed: that "CryoGrip Pro, Blue/Glacier" is the exact "Cryogrip blue plate" the supplier means (check the product page's variant list or the plate's label), that the 256 mm plate fits the P2S, and which printer has the 0.8 mm nozzle installed. No print has been run.
+Not confirmed: that "CryoGrip Pro, Blue/Glacier" is the exact "Cryogrip blue plate" the supplier means (check the product page's variant list or the plate's label), that the 256 mm plate fits the P2S, and whether a 0.8 mm nozzle is available for a P2S. Kevin's 0.8 mm nozzle is for the H2C, which is busy; prototyping starts on the P2S printers. No print has been run.
 
 ## Manual limitation
 
@@ -39,7 +39,7 @@ Record batch, initial mass and dimensions, drying conditions, exposure duration,
 ## Still needed
 
 - Exact spool/batch and product-specific technical/safety documentation.
-- Confirmed first printer and feed path; which machine has the 0.8 mm nozzle installed (plates and nozzle are on hand).
+- Confirmed first TimeMass printer and feed path: H2C once free, or a P2S if it gets a 0.8 mm nozzle.
 - Resolution of conflicting supplier instructions and a validated print profile.
 - Species, growth medium, dose, dissolution rate, and exposure conditions.
 - Physical fit, water-exposure, glow, and plant-growth evidence.
