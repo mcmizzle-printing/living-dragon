@@ -16,6 +16,8 @@ The supplier describes a printable filament containing strontium aluminate and p
 
 Product-specific directions specify a 0.8 mm nozzle, Cryogrip blue plate, and drying at 68°C for at least 24 hours. The embedded printing section instead names “Stick, Spark & Glow” and lists two hours of drying. Do not adopt that section as a verified profile for this product; resolve the mismatch before setting machine parameters.
 
+Product page re-read 2026-12-25 (page partly truncated in the fetch): it now gives drying as "68 C (155 F) for at least 2 hours, or 55 C for 24 to 48 hours", which differs from the 68°C for at least 24 hours recorded on 2026-09-07; the page may have changed. It still says to "always use a 0.8mm nozzle" and recommends a CryoGrip blue plate. It also states: the product is "For Subscribers only"; listed price $40.99; filaments are "not vacuum-sealed"; TimeMass filaments are "not toys" and should be kept "out of reach of children and pets at all times." Diameter (1.75 ± 0.15 mm) and "Mass: 0.77lb" (about 349 g) appear in a block describing all of the supplier's filaments, so they may not be specific to this spool, and the page does not say whether 0.77 lb is net filament or includes the spool.
+
 On hand (Kevin, 2026-12-25): a 0.8 mm nozzle and two BIQU plates bought for this product. Plate details come from price-watcher's records of Kevin's BIQU order (bought directly from BIQU, ordered 2026-09-07, delivered about 2026-09-15):
 
 | Plate | Listed fit | Recorded surface |
@@ -42,11 +44,11 @@ Project implications, proposed: the supplier's own usage puts seeds in potting s
 
 ## Quantity on hand
 
-Kevin estimates 200–300 g on the spool (2026-12-25, not weighed). Rough planning estimate, not a measurement: a leaf insert might weigh about 5–10 g at the two-foot size (density and insert geometry unknown), and the concept shows roughly 30–40 dorsal inserts, so a full set could use about 150–400 g before test prints and waste. Proposed: spend this spool on prototypes and trials, and check whether the product can be reordered before committing to a full set. Weigh the spool (and estimate the empty spool's weight) before drying to set the real budget.
+Kevin estimates 200–300 g on the spool (2026-12-25, not weighed). The supplier's line-wide spec is 0.77 lb (about 349 g), net or gross not stated. Rough planning estimate, not a measurement: a leaf insert might weigh about 5–10 g at the two-foot size (density and insert geometry unknown), and the concept shows roughly 30–40 dorsal inserts, so a full set could use about 150–400 g before test prints and waste. Proposed: spend this spool on prototypes and trials, and note that the product page lists it as subscribers-only, so more may not be available on demand. Weigh the spool (and estimate the empty spool's weight) before drying to set the real budget.
 
 ## Drying plan — proposed, not validated
 
-Kevin will dry TimeMass in his Bambu AMS 2 Pro (2026-12-25). Bambu lists the AMS 2 Pro's maximum drying temperature as about 65°C (not yet checked against the unit's own documentation), below the supplier's 68°C for at least 24 hours. Proposed: dry at the AMS 2 Pro maximum for longer than 24 hours and weigh the spool before and after to record mass loss. Whether 65°C dries this product adequately is untested. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
+Kevin will dry TimeMass in his Bambu AMS 2 Pro (2026-12-25). Bambu lists the AMS 2 Pro's maximum drying temperature as about 65°C (not yet checked against the unit's own documentation), which cannot reach the 68°C option but can run the supplier's lower-temperature option, 55°C for 24 to 48 hours (product page, 2026-12-25). Proposed: dry at 55°C for 48 hours and weigh the spool before and after to record mass loss. Whether this dries this product adequately is untested. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
 
 ## Manual limitation
 
