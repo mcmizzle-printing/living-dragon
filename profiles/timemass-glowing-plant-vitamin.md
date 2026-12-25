@@ -57,7 +57,7 @@ First run (Kevin, 2026-12-25): AMS 2 Pro at 65°C for 4 hours, started from 559 
 | 0 h | 559 g | — |
 | about 2 h (mid-run check) | 556 g | −3 g |
 
-The run continues to 4 hours. Proposed: reweigh at 4 hours and every 2 hours after; treat the spool as dry when it loses less than about 1 g in 2 hours, then confirm with a test print. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
+Kevin stopped the dry after about 2 hours (a little past the 556 g reading) so P2S-1 could print the PETG segment, then restarted it during the print: AMS 2 Pro set for 2 hours, which the printer capped at 55°C while printing (Farmhand fleet read, 11:54). Total time at temperature is therefore about 2 h at 65°C plus 2 h at 55°C, not a continuous 4 h at 65°C. Proposed: reweigh at 4 hours and every 2 hours after; treat the spool as dry when it loses less than about 1 g in 2 hours, then confirm with a test print. After drying, feed from an external spool holder or dry box rather than through the AMS, per the manual guidance below.
 
 ## Supplier seed pod STL — digital checks only
 

@@ -11,6 +11,10 @@
 - Outcome against acceptance criteria: Not yet tested; criteria proposed in [`experiments/003-insert-geometry/protocol.md`](../experiments/003-insert-geometry/protocol.md).
 - Next action: Print the segment and three inserts, then run experiment 003.
 
+## Update: segment print started
+
+Started on P2S-1 at about 11:56 through Farmhand (Library id `20261225113334-4e2127c0`), with Kevin's approval. Farmhand's slice: 0.20 mm Standard @BBL P2S, black SUNLU PETG Standard (spool #119, AMS A1), textured PEI, 80°C bed, about 70 min, 37.5 g. Confirmed `RUNNING` in Farmhand's fleet read at 11:54 (printer homing, layer 0 of 75). Result pending.
+
 ## Design choices (Claude's, for Kevin to review)
 
 - Curved in plan view rather than in side view, so every wall is vertical and every pocket opens upward. This tests socket fit; it is not the final back shape.
