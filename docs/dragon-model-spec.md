@@ -1,0 +1,73 @@
+# Dragon model spec — draft v0
+
+**Status:** Draft, 2026-12-25. Proposed by Claude for Kevin's review; nothing here is approved. Values marked *(proposed)* need Kevin's decision.
+
+## Outcome
+
+A highly detailed, printable 3D model of the dragon that matches the hero image of the [concept board](images/living-dragon-concept.png): the large left panel. It must be printed in PETG, with the TimeMass insert sockets and planter volumes built in.
+
+## Approach
+
+AI generates the raw sculpt; scripted Blender work turns it into a print. Each stage ends at a gate with checks. Kevin approves the gates that depend on taste, and the measurable gates pass on their checks alone.
+
+| Gate | Deliverable | Passes when |
+| --- | --- | --- |
+| G0 | This spec | Kevin approves requirements and the proposed values |
+| G1 | Reference views of the dragon alone: front, side, back, three-quarter; plain background, flat light, no plants or inserts | Kevin approves; R1 and R4 features visible in the views |
+| G2 | 3–5 raw AI meshes | Each scored against R1–R4 from renders at the hero camera; Kevin picks one |
+| G3 | Cleaned master sculpt | R5 and R6 pass; detail coupon printed and approved |
+| G4 | Functional master | R7–R9 pass |
+| G5 | Printable sections | R10–R15 pass, all toolkit checks clean |
+| G6 | First printed section | Fit and finish recorded in the build log |
+
+## Requirements
+
+### Form (match the concept)
+
+- **R1 Pose.** Upright, seated dragon. The neck is an S-curve rising above the body, and the head is lowered and turned toward the viewer's right. The wing on the viewer's left is raised and spread behind the body. A clawed foreleg grips the rock. The tail curls around the front of the base. *Check:* side-by-side render at the hero camera; Kevin approves.
+- **R2 Silhouette.** Render the model's silhouette from a camera matched to the hero image, and compare it with a mask traced from that image. Overlap (intersection over union) must be at least 0.80 *(proposed)*. *Check:* scripted mask comparison.
+- **R3 Proportions.** Ratios of head length, neck length, torso height, wing span and tail length are within ±10% of landmarks traced on the hero image *(proposed)*. *Check:* landmark measurement script.
+- **R4 Feature checklist.** Each item must be present:
+  - two swept-back horns, brow ridges and defined jaw
+  - eye sockets, sized for a possible glow insert
+  - wing finger bones and a membrane
+  - forelegs with claws gripping the rock, and a visible hind leg
+  - transverse belly plates; overlapping body scales
+  - a dorsal crest line, where the inserts go
+  - the tail curl
+  - a rocky base with planting pockets
+
+  *Check:* checklist against renders.
+
+### Detail
+
+- **R5 Scales survive printing.** At full size: body scales 4–12 mm across with relief at least 0.6 mm deep; belly plates at least 0.8 mm deep; no detail finer than 0.5 mm that matters *(proposed)*. These are sized for a 0.4 mm nozzle at 0.12–0.16 mm layers. *Check:* depth sampling script, then a printed 60 mm detail coupon from the flank and the head.
+- **R6 Mesh resolution.** Triangle edges no longer than 0.5 mm in detailed regions; closed, manifold mesh. *Check:* mesh statistics.
+
+### Function
+
+- **R7 Insert path.** 30–40 leaf sockets along the crest from head to tail tip, placed and tilted as on the concept. They use the socket geometry and clearance that experiment 003 selects. Each socket drains and can be reached for removal. *Check:* count, placement render and fit coupon.
+- **R8 Planter volumes.** The base pockets and the space between the body and the wing hold soil. Each pocket has drain holes and a stated soil volume. *Check:* volume and drainage path in the model.
+- **R9 Eyes** *(proposed: optional)*. Sockets for small glow inserts, or a solid eye.
+
+### Printing
+
+- **R10 Size.** 610 mm (two feet) from the bottom of the base to the highest point *(Kevin's working target; confirm)*.
+- **R11 Sections.** Every section fits the chosen printer: the P2S has about 228 mm usable width, and the H2C 330 × 320 mm *(printer to confirm)*. Cuts sit at natural seams: wing roots, the base of the neck, along the tail, base to body.
+- **R12 Printability.** Every section passes the printing-toolkit checks: watertight, on-bed, islands and the slicer check. PETG walls are at least 2.4 mm; the wing membrane is at least 3 mm. Decide whether supports are allowed for organic overhangs *(proposed: yes, tree supports, removable without scarring visible scales)*. The toolkit checks assume no supports.
+- **R13 Joints.** Keyed and hidden, with alignment keys in pockets on both sides. No male part may protrude (per the mesh-preflight rules). The assembled dragon can be taken apart for repair.
+- **R14 Stability.** The centre of mass sits inside the base footprint, and the assembled model, with wet soil, stays upright when tilted 10°. *Check:* computed, with a stated soil density.
+- **R15 Budget.** Estimated PETG mass and print time for each section and in total, read from slicer results.
+
+## Tools
+
+- AI image generation for G1 and AI image-to-3D for G2. Service to be chosen; see the open questions.
+- Blender 5.2 LTS, driven by scripts, for cleanup, detail, sockets, sectioning and renders at the hero camera.
+- printing-toolkit checks (`ptk-*`) and the Bambu Studio slicer check for every section.
+
+## Open questions for Kevin
+
+1. Image generation: generate the G1 views himself in ChatGPT, or provide an API key so Claude can.
+2. Image-to-3D: a free Hugging Face token (Hunyuan3D or TRELLIS hosted demos) or a paid service API key.
+3. Permission to upload the concept image and generated views to the chosen services.
+4. Size (R10), printer (R11), supports (R12) and eyes (R9).
