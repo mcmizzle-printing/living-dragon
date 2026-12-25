@@ -15,6 +15,8 @@
 
 TimeMass spool weighed 559 g gross before drying. Drying started in the AMS 2 Pro at 65°C for 4 hours (Kevin). Mid-run check after about 2 hours: 556 g gross, a 3 g loss (±1 g scale resolution). The 4-hour run continues; reweigh at the end. Details are in the [TimeMass profile](../profiles/timemass-glowing-plant-vitamin.md).
 
+Correction and 24 h run: the 4-hour run was stopped after about 2 hours for the PETG print. A 2 h restart at 55°C was stopped about 90 minutes early (Farmhand). The manual's Edition 2 calls for 55°C for 24 to 48 hours. At Kevin's choice, Farmhand started a 55°C, 24-hour run on P2S-1's AMS A at about 12:27 on 2026-12-25, ending about 12:27 on 2026-12-26 (24 h is the AMS's single-run maximum). Total drying then comes to about 2 h at 65°C plus 24.5 h at 55°C. Proposed: Kevin weighs the spool during and at the end of the run, and starts a second run toward 48 h if it is still losing more than about 1 g in 2 hours.
+
 ## Facts from Kevin
 
 - TimeMass Glowing Plant Vitamin and black PETG have arrived.
