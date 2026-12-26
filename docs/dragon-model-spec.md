@@ -91,3 +91,10 @@ AI generates the raw sculpt; scripted Blender work turns it into a print. Each s
   | 03 | Hunyuan3D 2 multi-view, `front-04`, `back-04`, `side-04` as the right view; standard mode, high decoding | 1.23M | Best so far: correct proportions all round, compact basin, angled wings; detail soft, with scales largely lost and belly plates and head frills kept |
 
   Mesh 03 is the working candidate. Its detail is short of R5, so G3 must restore scale relief, for example with a displacement pattern in Blender. No mesh checks (R6, watertightness) have been run on 03 yet.
+- **G2 pick, 2026-12-25:** Kevin approved mesh 03 and confirmed 610 mm (two feet) tall.
+- **G3 step 1, master v0 (2026-12-25):** `cad/dragon/g3_master.py` applies the axis rotation, scales to 610 mm, puts the base on z = 0 and voxel-remeshes at 1.0 mm. Results for `work/meshes/g3-master-v0.stl`:
+  - 3.21M triangles; no open edges; 6 non-manifold edges and one 8-vertex speck, both to clean up.
+  - Overall 614 mm wide across the wings, 414 mm deep, 610 mm tall. The base footprint is about 414 × 372 mm.
+  - Solid volume 20.9 L, about 26.5 kg as solid PETG, so the master must be hollowed. Surface area is 1.14 m², so a 2.4–3 mm shell is about 3.5–4.3 kg of PETG, an upper bound before thin parts and infill are counted.
+  - Too large for any single bed (H2C 330 × 320 × 325 mm), so R11 sectioning is required.
+- **G3 scale detail, first test (2026-12-25):** `cad/dragon/g3_scales_test.py` displaces the body with a 3D Voronoi cell pattern (14 mm cells, 1.5 mm deep, wings and base masked out). It is visible but reads as cracked mud rather than overlapping plate scales, and it fails R5's look. Directional overlapping scales need either a placed-scale method (Geometry Nodes instancing scale shapes along the body) or a more detailed source mesh.
