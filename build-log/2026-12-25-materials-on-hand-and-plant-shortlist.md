@@ -51,6 +51,8 @@ Before any insert exists, germinate pantry chia on a neutral surface (damp paper
 
 Kevin started the chia control around 10:30 CST on 2026-12-25, about 1.5 hours before he reported it: pantry chia sprinkled on a wet paper towel and covered with plastic wrap. Day-0 photo supplied by Kevin (about 12:10 CST): seeds spread over a paper towel on a pink plate under plastic wrap, several hundred seeds (Kevin: "probably hundreds"), with dense clumps in the middle and sparser seeds toward the edges. The clumps make a full count impractical, so track germination as an estimated percentage, plus an exact count in one sparse corner region chosen in the first follow-up photo. Location: kitchen counter, little natural light; home at 68°F (20°C), per Kevin. Chia germinates in the dark, so low light should not delay sprouting, but 20°C is at the cool end of typical germination ranges and may slow it by a day or so (general guidance, not measured here). Sprouts will need light after germinating to avoid leggy growth. No PETG-scrap comparison was set up. Proposed daily record: photo, number sprouted (or an estimate if the seeds can't be counted), and whether the towel is still damp. Expect first sprouts in about 2–4 days.
 
+- **Check, 2026-12-26 17:01 CST (about 31 h):** Kevin reports no sign of sprouting yet. Within the expected range; no photo, count or towel-moisture note this time.
+
 ## Cautions recorded
 
 - Do not eat anything grown on TimeMass inserts until product safety documentation is reviewed.
