@@ -104,3 +104,10 @@ AI generates the raw sculpt; scripted Blender work turns it into a print. Each s
   - Clearly the best mesh so far, and close to R5 without added displacement: overlapping plate scales on the neck, flanks, haunches and back; ribbed belly plates; distinct claws, horns, frills and the crested head; finger bones and scalloped edges on the wings; a scaled tail coiled round the basin rim.
   - Weak points: the wings are thin membranes, and their thickness at 610 mm must be measured against R12 (≥3 mm) in G3; the tips of the wing spars end in balls, as in mesh 03; the back of the basin and tail are less defined than the front.
   - Proposal: replace mesh 03 with mesh 04 as the G3 source, rerun `g3_master.py` on it, and drop the Voronoi scale test. Awaiting Kevin's approval.
+- **G3 source switched to mesh 04 (Kevin, 2026-12-26):** "Make it so." The Voronoi scale test is dropped.
+- **G3 master v1 (2026-12-26):** `g3_master.py` now takes an up-axis argument and skips the voxel remesh when `voxel_mm` is 0. Mesh 04 is already manifold, and a 1 mm remesh would blur the scale relief. Run: `... g3_master.py -- work/meshes/hy3d31-04-front-tq-1p5m.stl work/meshes/g3-master-v1.stl 610 0 Z`. Results for `work/meshes/g3-master-v1.stl`, measured in Blender:
+  - 1,495,572 triangles; one component; 0 non-manifold edges (R6 met for the raw surface).
+  - 637 mm across the wings, 413 mm deep, 610 mm tall; the base footprint is about 391 × 334 mm.
+  - Solid volume 16.8 L (about 21 kg as solid PETG); surface area 1.10 m², so a 2.4–3 mm shell is about 3.4–4.2 kg of PETG, an upper bound.
+  - Wall thickness, sampled along the inward normal: wings 6.4 mm at the 5th percentile, 14 mm median, no samples under 3 mm, so R12's 3 mm wing minimum is met with margin. The worry about thin membranes was wrong: the wings are thick slabs, and could be thinned to save material.
+  - Next: hollow to a shell (leaving the wings solid or lightly hollowed), plan the planter basin depth and drainage (R8), then section for the H2C and P2S beds (R11).
