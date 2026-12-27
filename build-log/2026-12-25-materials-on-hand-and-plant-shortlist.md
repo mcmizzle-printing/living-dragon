@@ -39,6 +39,11 @@ Check each purchase against the ASPCA toxic and non-toxic plant lists before it 
 | Low-medium fallback for inserts | Air plants (*Tillandsia*), *Sedum morganianum* (the only ASPCA-confirmed sedum) | Need little or no medium if inserts hold very little. |
 | Planted base | Fittonia, baby tears (*Soleirolia soleirolii*) | Small leafy plants matching the concept base. |
 
+Plant direction (Kevin, 2026-12-27): "I'd prefer moss and/or shorter low light plants", with chia kept for experiments (read as "we can experiment on chia"). Consequences, proposed:
+- Inserts hold live moss pieces or plugs pressed into the soil, not seeds, so the insert cup needs a wide, shallow opening.
+- Moss and Fittonia tolerate low light but want steady moisture and humidity. That suits a shelf away from a window, but makes TimeMass's swelling in standing water a bigger factor in experiment 002.
+- Chia stays the fast test plant for experiments 001, 002 and 004.
+
 Sourcing notes from price-watcher (2026-12-25): *Sagina subulata* is an outdoor perennial mostly shipped in spring, so hold it; live sheet moss and Fittonia are available online with winter-shipping heat packs; garden-center listings sold as "baby tears" may be a different plant (for example *Pilea depressa*), so check the species name.
 
 Excluded because of the dog: pothos and creeping fig (*Ficus pumila*), both on the ASPCA list as toxic to dogs. The earlier chat suggestion of creeping fig is withdrawn.
