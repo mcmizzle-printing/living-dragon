@@ -124,3 +124,8 @@ AI generates the raw sculpt; scripted Blender work turns it into a print. Each s
   - The lower pose is much wider, so 24 in tall now means about 82 cm across, against 64 cm for v1. The final size needs Kevin's review after the proof.
   - Proof sizing: at 200 mm tall it is 269 × 192 mm, which fits the H2C (330 × 320 × 325) in one piece but not the P2S (228 mm usable). About 170 mm tall is the largest that fits the P2S.
   - The free Hugging Face Hunyuan3D 2.1 fallback refused: the ZeroGPU quota for visitors who aren't signed in is used up.
+- **Proof sizing (Kevin, 2026-12-27):** "I'm fine with scaling down if needed"; the printers are free when he wants them. Rotated 58° about Z, master v2 at 200 mm tall has a 212 × 212 mm footprint, so it fits the P2S (228 mm usable) as well as the H2C. Unrotated it is 269 × 192 mm.
+- **G5 proof, first build (2026-12-27):** `cad/dragon/proof.py -- work/meshes/g3-master-v2.stl work/meshes/dragon-proof-200.stl 200 58` scales, rotates and centres the master at (128, 128).
+  - `ptk-check-all`: 212.0 × 211.7 × 200.0 mm, 1,499,868 triangles, 0 open edges, on the bed.
+  - `ptk-islands`: 55 islands and 210 cantilevers. Islands at z < 1 mm are separate patches of the base touching the plate. The rest are the downward-facing tips of an organic sculpture: claws, scale edges, the chin and the wing-spar balls (z ≈ 186 mm). This was expected; a sculpture needs supports, as R12 allows.
+  - Farmhand slice (P2S, 0.20 mm Standard, PETG, supports off): 14.6 h, 388 g, with Bambu's floating-regions warning. Farmhand's slice tool has no support option, so the supported slice has to be checked in Bambu Studio with tree supports.
