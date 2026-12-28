@@ -34,10 +34,9 @@ The 200 mm one-piece proof is **parked** (Kevin, 2026-12-27). The file `work/mes
 
 **TimeMass spool.**
 - The last 55°C drying run ended about 20:41 on 2026-12-26.
-- Weights so far: 559 g at the start, then 542 g on 2026-12-26 14:43.
+- Weights so far: 559 g at the start, 542 g on 2026-12-26 14:43, 537 g on 2026-12-27 18:03.
 - It sits unloaded in P2S-1's AMS A4 at about 12% humidity.
 - It is too small for the AMS, so it must print from an external spool holder.
-- Kevin will weigh it tonight.
 
 **Chia control.** Started 2026-12-25 at 10:30. No sprouts at about 48 h (2026-12-27), which is still within the expected 2–4 days at 68°F.
 
