@@ -58,6 +58,7 @@ Kevin started the chia control around 10:30 CST on 2026-12-25, about 1.5 hours b
 
 - **Check, 2026-12-26 17:01 CST (about 31 h):** Kevin reports no sign of sprouting yet. Within the expected range; no photo, count or towel-moisture note this time.
 - **Check, 2026-12-27 about 11:00 CST (about 48 h):** Kevin reports no sprouts yet. Still inside the 2–4 day expectation at 20°C.
+- **Check, 2026-12-29 17:22 CST (about 103 h, day 4):** Kevin reports no sprouts. This is past the usual 1–3 days for chia and at the end of the 2–4 days expected at 20°C. Hypotheses, cheapest check first: the towel dried out; sprouts too small to see in the seed gel; the seeds stifled in gel or rotting where they clump (look for mould or a sour smell); a cool spot (68°F); old or non-viable pantry seed. Proposed: inspect moisture, gel and smell, then restart a counted batch of 20 sparse seeds on a damp, not soaked, towel in a warmer spot (about 75°F).
 
 ## Cautions recorded
 
